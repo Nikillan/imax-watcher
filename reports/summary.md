@@ -1,13 +1,13 @@
 # Coverage & Findings Summary
 
-_Generated 2026-12-01 19:05 UTC_
+_Generated 2026-12-03 00:18 UTC_
 
 ## Release events (last 7 days)
 
 None recorded in the last 7 days.
 
 ## Coverage
-- Polls attempted: 27316, succeeded: 8232 (30.1%)
+- Polls attempted: 27320, succeeded: 8232 (30.1%)
 - Longest gap between successful polls: 4:53:31.616000 (INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai)
 - Hot-window / Tier 2 polls run: n/a (Tier 2 deferred, `tiers.tier2_enabled: false`)
 
